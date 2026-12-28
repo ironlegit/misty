@@ -3,7 +3,7 @@ version: "15"
 
 agents:
   root:
-    model: mistral/mistral-medium-latest
+    model: mistral/mistral-large-latest
     description: Repo agent — implements features via PR
     instruction: |
       Work only inside the mounted repository.
