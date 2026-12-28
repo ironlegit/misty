@@ -6,7 +6,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
   ca-certificates curl git jq \
   && rm -rf /var/lib/apt/lists/*
 
-ARG DOCKER_AGENT_VERSION=v1.141.0
+# Check new versions: https://github.com/docker/docker-agent/releases
+ARG DOCKER_AGENT_VERSION=v1.174.0
 RUN curl -fsSL "https://github.com/docker/docker-agent/releases/download/${DOCKER_AGENT_VERSION}/docker-agent-linux-amd64" \
   -o /usr/local/bin/docker-agent \
   && chmod +x /usr/local/bin/docker-agent
